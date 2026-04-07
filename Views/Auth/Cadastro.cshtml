@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Cadastro";
+}
+
+<div class="login-container">
+    <div class="login-card">
+        <h1>Cadastro Técnico</h1>
+
+        <form method="post">
+            <input type="text" name="nome" placeholder="Nome" required>
+            <input type="email" name="email" required>
+            <input type="password" name="senha" required>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        configurarOlhinho('togglePassword1', 'password');
+        configurarOlhinho('togglePassword2', 'confirm-password');
+    </script>
+}
